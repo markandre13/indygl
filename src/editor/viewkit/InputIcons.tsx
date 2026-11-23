@@ -27,18 +27,10 @@ export function IconMouseRight() {
     )
 }
 export function IconKey(props: { label: string }) {
-    let x
-    switch (props.label) {
-        case 'W':
-            x = 2.5
-            break
-        default:
-            x = 4.5
-    }
     return (
         <svg viewBox="0 0 16 16" width={16} height={16}>
             <rect x={0.5} y={0.5} width={15} height={15} stroke="currentcolor" fill="none" rx={4} ry={4} />
-            <text fill="currentcolor" x={x} y={12.5}>{props.label}</text>
+            <text fill="currentcolor" x={8} y={8} text-anchor="middle" dominant-baseline="central">{props.label}</text>
         </svg>
     )
 }
