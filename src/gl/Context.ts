@@ -5,7 +5,6 @@ import { Mat4Model } from './Mat4Model'
 import { bind } from 'src/editor/appkit/details/decorators/bind'
 import { BindGroupLayoutCollection } from './details/BindGroupLayoutCollection'
 import { ShaderCollection } from './shaders/ShaderCollection'
-import { replaceChildren } from 'toad.jsx/jsx-runtime'
 import { deg2rad } from './algorithms/deg2rad'
 import { AxisRenderer } from './AxisRenderer'
 import type { Controller } from 'src/editor/controllers/Controller'
@@ -14,6 +13,7 @@ import { ObjectSelection } from './ObjectSelection'
 import type { Point } from './types/Point'
 import { Root } from 'src/nodes/IndyNode'
 import { Texture } from './buffers/Texture'
+import { replaceChildren } from 'toad.jsx'
 
 export enum Projection {
     ORTHOGONAL,

@@ -67,10 +67,12 @@ export class Mesh extends IndyNode implements MeshData {
      * vertex flags
      * 
      * * 1: selected
-     * 
-     *      similar to Blender, which edges are selected in edit mode is persisted
      */
     vflags?: Array<number>
+    /**
+     * the last selected point
+     */
+    activePoint?: number
 
     /** vertex color, e.g. used to color points in edit mode, visuallize weights, blendshape */
     rgb?: ArrayLike<number>

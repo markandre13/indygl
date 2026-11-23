@@ -8,13 +8,12 @@ import { ViewportShading } from "../app/ViewportShading"
 import type { Material } from "src/nodes/Material"
 
 // NEXT STEPS
-// STEP 1 DONE
+// STEP 1
 // when x-ray mode is off (wire and solid)
 // * draw faces in black when during pick
-// STEP 1.1
-// * persist/restore selected points
 // STEP 1.2
 // * select with/without shift key
+// * and last select ed point, which is per object
 // STEP 1.3
 // * move selected points
 // STEP 1.5
@@ -168,7 +167,7 @@ export class PointSelectController extends Controller {
 
         // TODO: search area around mouse click!!!
         // const edgeIdx = rgba[pickIdx] + (rgba[pickIdx + 1] << 8) + (rgba[pickIdx + 2] << 16) - 1
-        const pointColorIdx = pointIdx * 3
+        // const pointColorIdx = pointIdx * 3
         // console.log(`pointer down ${ev.x}, ${ev.y} -> ${rgba[pickIdx]}, ${rgba[pickIdx + 1]}, ${rgba[pickIdx + 2]}, idx2=${edgeIdx}, idx3=${edgeColorIdx}`)
 
         readbackBuffer.unmap()
@@ -184,12 +183,36 @@ export class PointSelectController extends Controller {
             if (node.vflags === undefined) {
                 node.vflags = new Array(node.xyz!!.length / 3).fill(0)
             }
+
+            if (!ev.shiftKey) {
+                node.activePoint = undefined
+                for (let i = 0; i < node.vflags.length; ++i) {
+                    node.vflags[pointIdx] &= 0xFE
+                }
+                edgeColors.fill(0)
+            } else {
+
+            }
+
+            const normalPointColor = [0, 0, 0]
+            const selectedPointColor = [1, 0.5, 0] // #fe7900
+            const activePointColor = [1, 1, 1]     // #ffffff
+
             node.vflags[pointIdx] ^= 1
 
             // toggle color of edge 
             // todo: blender has last selected point in white
             // todo: blender uses shift to add to selection, non-shift to deselect other points
-            const v = node.vflags[pointIdx] ? [1, 0.5, 0] : [0, 0, 0] // #fe7900
+
+            // active point to n
+            if (node.activePoint !== undefined) {
+                const pointColorIdx = node.activePoint * 3
+                edgeColors[pointColorIdx] = normalPointColor[0]
+                edgeColors[pointColorIdx + 1] = normalPointColor[1]
+                edgeColors[pointColorIdx + 2] = normalPointColor[2]
+            }
+            const v = node.vflags[pointIdx] ? activePointColor : normalPointColor
+            const pointColorIdx = pointIdx * 3
             edgeColors[pointColorIdx] = v[0]
             edgeColors[pointColorIdx + 1] = v[1]
             edgeColors[pointColorIdx + 2] = v[2]
