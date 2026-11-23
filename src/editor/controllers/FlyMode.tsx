@@ -79,13 +79,13 @@ export class FlyMode extends Controller {
             <span>FLYMODE:</span>
             <IconMouseLeft /><span>Confirm</span>
             <IconMouseRight />/ESC<span>Cancel</span>
-            <IconKey key='W' /><IconKey key='A' /><IconKey key='S' /><IconKey key='D' /><span>Move</span>
-            <IconKey key='E' /><IconKey key='Q' /><span>Up/Down</span>
-            <IconKey key='R' /><IconKey key='F' /><span>Local Up/Down</span>
+            <IconKey label='W' /><IconKey label='A' /><IconKey label='S' /><IconKey label='D' /><span>Move</span>
+            <IconKey label='E' /><IconKey label='Q' /><span>Up/Down</span>
+            <IconKey label='R' /><IconKey label='F' /><span>Local Up/Down</span>
             <IconShift /><span>Fast</span>
             <IconOption /><span>Slow</span>
-            <IconKey key='+' /><IconKey key='-' /><span>Acceleration</span>
-            <IconKey key='Z' /><span>Z Axis Correction</span>
+            <IconKey label='+' /><IconKey label='-' /><span>Acceleration</span>
+            <IconKey label='Z' /><span>Z Axis Correction</span>
         </>
     }
     override pointerdown(ev: PointerEvent): void {

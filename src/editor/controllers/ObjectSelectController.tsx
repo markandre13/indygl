@@ -24,9 +24,9 @@ export class ObjectSelectController extends Controller {
         return <>
             <IconMouseLeft /><span>Select</span>
             <IconMouseMiddle /><span>Rotate View</span>
-            <IconKey key="G" /><span>Grab</span>
-            <IconKey key="R" /><span>Rotate</span>
-            <IconKey key="S" /><span>Scale</span>
+            <IconKey label="G" /><span>Grab</span>
+            <IconKey label="R" /><span>Rotate</span>
+            <IconKey label="S" /><span>Scale</span>
         </>
     }
 

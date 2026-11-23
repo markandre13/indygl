@@ -18,7 +18,7 @@ export class BasicController extends Controller {
         this.context = view
     }
     override keyboardInfo() {
-        return <>BASIC: <IconKey key="`" />Flymode</>
+        return <>BASIC: <IconKey label="`" />Flymode</>
     }
     override keydown(ev: KeyboardEvent): void {
         const ctx = this.context

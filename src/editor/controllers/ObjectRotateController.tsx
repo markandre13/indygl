@@ -100,8 +100,8 @@ export class ObjectRotateController extends Controller {
             <span>ROTATE:</span>
             <IconMouseLeft /><span>Confirm</span>
             <IconMouseRight /><span>Cancel</span>
-            <IconKey key='X' /><IconKey key='Y' /><IconKey key='Z' /><span>Axis</span>
-            <IconShift /><IconKey key='X' /><IconKey key='Y' /><IconKey key='Z' /><span>Plane</span>
+            <IconKey label='X' /><IconKey label='Y' /><IconKey label='Z' /><span>Axis</span>
+            <IconShift /><IconKey label='X' /><IconKey label='Y' /><IconKey label='Z' /><span>Plane</span>
         </>
     }
 

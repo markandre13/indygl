@@ -156,10 +156,10 @@ export function MainScreen(props: MainScreenProps) {
             <IconMouseLeft /><span>Select</span>
             <IconMouseMiddle /><span>Rotate View</span>
             <IconMouseRight /><span>Options</span>
-            <IconKey key="W" />
-            <IconKey key="A" />
-            <IconKey key="S" />
-            <IconKey key="D" />
+            <IconKey label="W" />
+            <IconKey label="A" />
+            <IconKey label="S" />
+            <IconKey label="D" />
             <IconShift />
             <IconOption />
         </div>
