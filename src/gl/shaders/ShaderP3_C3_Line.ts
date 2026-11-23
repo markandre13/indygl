@@ -1,4 +1,3 @@
-import { FLOAT32_NUM_BYTES } from "src/gl/buffers/sizeof"
 import type { Context } from "src/gl/Context"
 import { Shader } from "./Shader"
 import { PositionBuffer } from "../buffers/PositionBuffer"
@@ -50,3 +49,5 @@ export class ShaderP3_C3_Line extends Shader {
         this.pipeline = device.device!.createRenderPipeline(pipelineDef)
     }
 }
+
+
