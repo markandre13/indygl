@@ -26,21 +26,21 @@
     "devDependencies": {
         "@types/chai-almost": "^1.0.3",
         "@types/earcut": "^3.2.4",
-        "@vitest/browser-playwright": "^5.0.5",
+        "@vitest/browser-playwright": "^5.1.1",
         "@webgpu/types": "^0.1.74",
         "chai-almost": "^1.0.1",
         "clickclick.js": "^0.0.1",
-        "concurrently": "^10.0.6",
+        "concurrently": "^10.0.7",
         "typescript": "^7.0.2",
-        "vite": "^8.3.5",
-        "vite-plugin-glsl": "^1.6.2",
-        "vitest": "^5.0.5"
+        "vite": "^8.3.8",
+        "vite-plugin-glsl": "^1.6.4",
+        "vitest": "^5.1.1"
     },
     "dependencies": {
         "bignumber.js": "^11.1.5",
         "earcut": "^3.2.4",
         "gl-matrix": "^3.4.4",
-        "toad.js": "^0.3.8"
+        "toad.js": "^0.4.0"
     },
     "allowScripts": {
         "fsevents@2.3.3": true
