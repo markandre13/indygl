@@ -1,5 +1,5 @@
 import { TripleModel } from "./TripleModel"
-import { FactorModel } from "./units/FactorModel"
+import { FactorModel } from "toad.js/appkit/units/FactorModel"
 
 export class Scale3Model extends TripleModel {
     readonly x = new FactorModel(1, { label: "X", step: 0.01 });

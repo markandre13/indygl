@@ -1,5 +1,5 @@
 import { mat4 } from 'gl-matrix'
-import { ValueModel, type ValueModelOptions, VALUE } from 'toad.js/appkit/ValueModel'
+import { ValueModel, type ValueModelOptions, VALUE, isSpecialValue } from 'toad.js/appkit/ValueModel'
 import { deg2rad } from './algorithms/deg2rad'
 import { euler2matrix } from './algorithms/euler'
 
@@ -22,15 +22,27 @@ export class Mat4Model extends ValueModel<mat4> {
         this.signal.emit({ type: VALUE })
     }
     rotateX(r: number) {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         this.value = mat4.rotateX(mat4.create(), this._value, r)
     }
     rotateY(r: number) {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         this.value = mat4.rotateY(mat4.create(), this._value, r)
     }
     rotateZ(r: number) {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         this.value = mat4.rotateZ(mat4.create(), this._value, r)
     }
     rotateTo(x: number, y: number, z: number) {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         const justTranslation = mat4.clone(this._value)
         // just rotation
         justTranslation[12] = justTranslation[13] = justTranslation[14] = 0

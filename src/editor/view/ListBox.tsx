@@ -1,4 +1,4 @@
-import { ValueModel } from "toad.js/appkit/ValueModel"
+import { isSpecialValue, ValueModel } from "toad.js/appkit/ValueModel"
 import { effect, makeRef, replaceChildren } from "toad.jsx/jsx-runtime"
 
 // for now I'll ignore toad.js' ArrayTableModel and SelectionModel in the hope
@@ -19,10 +19,16 @@ class ShapeKey {
 
 class ListModel<T> extends ValueModel<T[]> {
     push(value: T) {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         this._value.push(value)
         this.signal.emit()
     }
     remove(value: T | null): T | null {
+        if (isSpecialValue(this._value)) {
+            throw Error(`${this._value.description}`)
+        }
         if (value === null) { return null }
         let index = this._value.indexOf(value)
         if (index === -1) { return null }

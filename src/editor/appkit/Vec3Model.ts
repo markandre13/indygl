@@ -1,5 +1,5 @@
 import { TripleModel } from "./TripleModel"
-import { LengthModel } from "./units/LengthModel"
+import { LengthModel } from "toad.js/appkit/units/LengthModel"
 
 export class Vec3Model extends TripleModel {
     readonly x = new LengthModel(0, { label: "X", step: 0.01 })

@@ -1,5 +1,5 @@
 import { Signal } from "toad.js/reactive/Signal"
-import type { UnitModel } from "./units/UnitModel"
+import type { UnitModel } from "toad.js/appkit/units/UnitModel"
 import { vec3 } from "gl-matrix"
 import { bind } from "./details/decorators/bind"
 

@@ -1,4 +1,4 @@
-import { LengthModel } from 'src/editor/appkit/units/LengthModel'
+import { LengthModel } from 'toad.js/appkit/units/LengthModel'
 import { TupleElementInput } from 'src/editor/viewkit/TupleElementInput'
 import { makeRef, replaceChildren } from 'toad.jsx/jsx-runtime'
 import { describe, expect, it } from 'vitest'

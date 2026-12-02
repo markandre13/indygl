@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { fit, xit } from '../../../spec'
 import BigNumber from 'bignumber.js'
-import type { ExpressionNode } from 'src/editor/appkit/details/expressions/ExpressionNode'
-import { evaluate, expression } from 'src/editor/appkit/details/expressions/expression'
-import { LengthUnit } from 'src/editor/appkit/units/LengthModel'
-import { Lexer } from 'src/editor/appkit/details/expressions/Lexer'
+import type { ExpressionNode } from 'toad.js/util/expressions/ExpressionNode'
+import { evaluate, expression } from 'toad.js/util/expressions/expression'
+import { LengthUnit } from 'toad.js/appkit/units/LengthModel'
+import { Lexer } from 'toad.js/util/expressions/Lexer'
 
 function num(node: ExpressionNode | undefined): number {
     if (node?.value instanceof BigNumber) {

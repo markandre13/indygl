@@ -1,4 +1,4 @@
-import { BigNumberModel } from "appkit/BigNumberModel"
+import { BigNumberModel } from "toad.js/appkit/BigNumberModel"
 import BigNumber from "bignumber.js"
 import { describe, expect, it } from "vitest"
 

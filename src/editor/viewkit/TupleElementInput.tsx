@@ -1,5 +1,5 @@
 import BigNumber from "bignumber.js"
-import type { UnitModel } from "../appkit/units/UnitModel"
+import type { UnitModel } from "toad.js/appkit/units/UnitModel"
 import { Chevron } from "./Chevron"
 import { makeRef, type HTMLElementProps } from "toad.jsx/jsx-runtime"
 

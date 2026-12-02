@@ -1,4 +1,4 @@
-import { RotationUnit } from "src/editor/appkit/units/RotationModel"
+import { RotationUnit } from "toad.js/appkit/units/RotationModel"
 import { deg2rad } from "src/gl/algorithms/deg2rad"
 import { rad2deg } from "src/gl/algorithms/rad2deg"
 import { describe, expect, it } from "vitest"

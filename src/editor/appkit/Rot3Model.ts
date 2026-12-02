@@ -1,6 +1,6 @@
 import { vec3 } from "gl-matrix"
 import { TripleModel } from "./TripleModel"
-import { RotationModel } from "./units/RotationModel"
+import { RotationModel } from "toad.js/appkit/units/RotationModel"
 import { deg2rad } from "src/gl/algorithms/deg2rad"
 
 export class Rot3Model extends TripleModel {

@@ -18,7 +18,7 @@ import { Material } from "src/nodes/Material"
 import { BlendShapeGroup } from "src/nodes/BlendShapeGroup"
 import { XForm } from "src/nodes/XForm"
 import type { Root } from "src/nodes/IndyNode"
-import { Menu } from "toad.js/menu/Menu"
+import { Menu } from "toad.js/viewkit/Menu"
 
 interface MainScreenProps extends HTMLElementProps {
     model: EditorModel
