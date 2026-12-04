@@ -1,4 +1,4 @@
-import { SpringLayout } from "../viewkit/SpringLayout"
+import { SpringLayout } from "toad.js/viewkit/SpringLayout"
 import type { EditorModel } from "../app/EditorModel"
 import { SelectionMode } from "../app/SelectionMode"
 import { IconRadioButton } from "../viewkit/IconRadioButton"
